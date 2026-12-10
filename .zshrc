@@ -19,17 +19,17 @@ source "$ZSH/oh-my-zsh.sh"
 
 # RootedCyber Banner
 clear
-echo ""
-echo "  ____             _           _  ____      _               "
-echo " |  _ \ ___   ___ | |_ ___  __| |/ ___|   _| |__   ___ _ __ "
-echo " | |_) / _ \ / _ \| __/ _ \/ _  | |  | | | | '_ \ / _ \ '__|"
-echo " |  _ < (_) | (_) | ||  __/ (_| | |__| |_| | |_) |  __/ |   "
-echo " |_| \_\___/ \___/ \__\___|\__,_|\____\__, |_.__/ \___|_|   "
-echo "                                      |___/                  "
-echo ""
-echo "          [ ROOTEDCYBER TERMINAL ]"
-echo "          [ ZSH RANDOM THEME ]"
-echo ""
+msg ""
+msg "  ____             _           _  ____      _               "
+msg " |  _ \ ___   ___ | |_ ___  __| |/ ___|   _| |__   ___ _ __ "
+msg " | |_) / _ \ / _ \| __/ _ \/ _  | |  | | | | '_ \ / _ \ '__|"
+msg " |  _ < (_) | (_) | ||  __/ (_| | |__| |_| | |_) |  __/ |   "
+msg " |_| \_\___/ \___/ \__\___|\__,_|\____\__, |_.__/ \___|_|   "
+msg "                                      |___/                  "
+msg ""
+msg "          [ ROOTEDCYBER TERMINAL ]"
+msg "          [ ZSH RANDOM THEME ]"
+msg ""
 
 # RootedCyber Message
 msg "Type zsh to change theme"
