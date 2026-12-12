@@ -21,6 +21,8 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting
 msg cloning oh-my-zsh
 msg
 git clone https://github.com/ohmyzsh/ohmyzsh ~/.oh-my-zsh
+command -v rm || ra
+rm ~/.zsh*
 cp ~/Zsh*e/.zsh* ~
 cp ~/Zs*e/so ~
 apt install zsh -y
