@@ -19,17 +19,18 @@ source "$ZSH/oh-my-zsh.sh"
 
 # RootedCyber Banner
 clear
+msg "========================================"
+msg "       ROOTEDCYBER ZSH THEME"
+msg "========================================"
 msg ""
-msg "  ____             _           _  ____      _               "
-msg " |  _ \ ___   ___ | |_ ___  __| |/ ___|   _| |__   ___ _ __ "
-msg " | |_) / _ \ / _ \| __/ _ \/ _  | |  | | | | '_ \ / _ \ '__|"
-msg " |  _ < (_) | (_) | ||  __/ (_| | |__| |_| | |_) |  __/ |   "
-msg " |_| \_\___/ \___/ \__\___|\__,_|\____\__, |_.__/ \___|_|   "
-msg "                                      |___/                  "
+msg " [✓] Initializing ROOTEDCYBER..."
+msg " [✓] Loading ZSH Configuration..."
+msg " [✓] Loading Plugins..."
+msg " [✓] Loading Random Theme..."
 msg ""
-msg "          [ ROOTEDCYBER TERMINAL ]"
-msg "          [ ZSH RANDOM THEME ]"
-msg ""
+msg "========================================"
+msg "          POWERED BY ROOTEDCYBER"
+msg "========================================"
 
 # RootedCyber Message
 msg "Type zsh to change theme"
